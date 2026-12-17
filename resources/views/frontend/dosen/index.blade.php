@@ -1,7 +1,7 @@
 @extends('layouts.frontend')
 
 @section('title', 'Dosen & Tenaga Kependidikan (Tendik) - ' . get_setting('division_name', 'Prodi Keperawatan'))
-@section('meta_description', 'Daftar dosen tetap, dosen spesialis keperawatan, dan tenaga kependidikan Program Studi S1 Keperawatan & Profesi Ners STIKES Panti Waluya Malang.')
+@section('meta_description', 'Daftar dosen tetap, dosen spesialis keperawatan, dan tenaga kependidikan ' . get_setting('division_name', 'Program Studi') . ' STIKES Panti Waluya Malang.')
 
 @section('content')
 <!-- Header Hero Banner -->
@@ -28,7 +28,7 @@
             </h1>
 
             <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Profil pendidik profesional, ners spesialis, dan tenaga kependidikan berdedikasi yang membimbing mahasiswa menjadi perawat kompeten dan berkarakter kasih.
+                Profil pendidik profesional, akademisi, dan tenaga kependidikan berdedikasi yang membimbing mahasiswa menjadi tenaga kesehatan kompeten dan berkarakter kasih.
             </p>
         </div>
     </div>
@@ -212,7 +212,7 @@
                 </div>
                 <h3 class="text-xl sm:text-2xl font-bold text-white">Lihat Bagan Struktur Organisasi Lengkap</h3>
                 <p class="text-xs sm:text-sm text-slate-300 max-w-xl">
-                    Ketahui tata kelola kepemimpinan, unit koordinasi sarjana & profesi, serta laboratorium pendidikan di Program Studi S1 Keperawatan & Profesi Ners.
+                    Ketahui tata kelola kepemimpinan, unit koordinasi akademik, serta laboratorium pendidikan di {{ get_setting('division_name', 'Program Studi') }}.
                 </p>
             </div>
             <a href="{{ route('profile') }}#struktur" class="px-6 py-3.5 rounded-2xl bg-white text-slate-900 hover:bg-slate-100 font-extrabold text-xs uppercase tracking-wider shadow-lg transition flex items-center whitespace-nowrap flex-shrink-0">
