@@ -21,7 +21,7 @@ use Illuminate\Support\Str;
 class DatabaseSeeder extends Seeder
 {
     /**
-     * Seed the application's database for Prodi S1 Keperawatan & Profesi Ners.
+     * Seed the application's database for Prodi S1 Ilmu Keperawatan.
      */
     public function run(): void
     {
@@ -51,7 +51,7 @@ class DatabaseSeeder extends Seeder
         $kaprodi = User::updateOrCreate(
             ['email' => 'keperawatan@pantiwaluya.ac.id'],
             [
-                'name' => 'Kaprodi S1 Keperawatan & Ners',
+                'name' => 'Kaprodi S1 Ilmu Keperawatan',
                 'role' => 'admin',
                 'password' => Hash::make('password123'),
                 'email_verified_at' => now(),
@@ -69,40 +69,40 @@ class DatabaseSeeder extends Seeder
             ]
         );
 
-        // 2. Pengaturan Profil & Identitas Prodi S1 Keperawatan & Profesi Ners
+        // 2. Pengaturan Profil & Identitas Prodi S1 Ilmu Keperawatan
         $defaultSettings = [
             // Identitas Program Studi
-            'division_name' => 'Program Studi S1 Keperawatan & Pendidikan Profesi Ners',
-            'division_short_name' => 'Prodi S1 Keperawatan & Ners',
-            'division_acronym' => 'S1 KEP & NERS',
+            'division_name' => 'Program Studi S1 Ilmu Keperawatan',
+            'division_short_name' => 'Prodi S1 Keperawatan',
+            'division_acronym' => 'S1 KEPERAWATAN',
             'division_type' => 'prodi',
-            'prodi_degree' => 'Sarjana Keperawatan (S.Kep) & Profesi Ners (Ns.)',
+            'prodi_degree' => 'Sarjana Keperawatan (S.Kep)',
             'prodi_accreditation' => 'Terakreditasi Baik Sekali (LAM-PTKes)',
-            'division_tagline' => 'Mewujudkan Ners Profesional, Unggul, Inovatif, dan Berkarakter Kasih',
+            'division_tagline' => 'Mewujudkan Sarjana Keperawatan Unggul, Inovatif, dan Berkarakter Kasih',
             'parent_institution' => 'STIKES Panti Waluya Malang',
             
             // Visual & Branding
-            'theme_primary_color' => '#c2410c', // Orange Tua (Warna Identitas Keperawatan & Ners)
+            'theme_primary_color' => '#c2410c', // Orange Tua (Warna Identitas S1 Keperawatan)
             'theme_secondary_color' => '#9a3412', // Dark Orange / Rust
             'theme_accent_color' => '#ea580c', // Orange-600
             'logo_url' => '',
-            'hero_banner_title' => 'Program Studi S1 Keperawatan & Pendidikan Profesi Ners',
-            'hero_banner_subtitle' => 'Mencetak Ners profesional, unggul dalam asuhan keperawatan holistik, serta berdaya saing global berlandaskan kasih.',
+            'hero_banner_title' => 'Program Studi S1 Ilmu Keperawatan',
+            'hero_banner_subtitle' => 'Mencetak Sarjana Keperawatan yang unggul dalam penguasaan sains keperawatan holistik, riset, serta berdaya saing global berlandaskan kasih.',
 
             // Tentang & Visi Misi
-            'about_title' => 'Tentang Prodi S1 Keperawatan & Profesi Ners',
-            'about_description' => "Program Studi S1 Keperawatan dan Pendidikan Profesi Ners STIKES Panti Waluya Malang menyelenggarakan pendidikan tinggi keperawatan terpadu yang memadukan tahap akademik Sarjana Keperawatan dan tahap Profesi Ners.\n\nKurikulum kami dirancang berbasis Outcome-Based Education (OBE) dan standar nasional KKNI, berorientasi pada keunggulan keperawatan holistik, paliatif, medikal bedah, serta kegawatdaruratan dan bencana.\n\nDidukung tenaga pengajar berkualifikasi S2/S3 Keperawatan dan Ners Spesialis, laboratorium berstandar rumah sakit, OSCE Center, serta jaringan Rumah Sakit Pendidikan Tipe A dan B, kami berkomitmen mencetak lulusan yang profesional, adaptif, dan berjiwa cinta kasih.",
-            'vision' => 'Menjadi Program Studi S1 Ilmu Keperawatan dan Pendidikan Profesi Ners yang Unggul, Inovatif, dan Berdaya Saing Global Berlandaskan Nilai-Nilai Kasih dan Kearifan Lokal pada Tahun 2035.',
-            'mission' => "1. Menyelenggarakan pendidikan sarjana keperawatan dan profesi ners bermutu tinggi berbasis kurikulum OBE (Outcome-Based Education).\n2. Mengembangkan penelitian inovatif berbasis bukti (Evidence-Based Nursing) guna memperkaya ilmu pengetahuan dan mutu pelayanan kesehatan.\n3. Melaksanakan pengabdian kepada masyarakat berbasis hasil riset keperawatan untuk meningkatkan derajat kesehatan komunitas dan kemandirian keluarga.\n4. Membina pembentukan karakter lulusan yang berintegritas tinggi, berdisiplin, beretika luhur, dan berjiwa cinta kasih dalam melayani sesama.\n5. Menjalin kerjasama strategis dengan rumah sakit pendidikan, industri pelayanan kesehatan, institusi internasional, dan organisasi profesi (PPNI).",
-            'prodi_graduate_profile' => "Lulusan dipersiapkan sebagai Care Provider (Pemberi Asuhan Keperawatan Komprehensif), Communicator, Educator & Health Promoter, Manager & Leader di fasilitas pelayanan kesehatan, serta Researcher pemula yang berdaya saing global.",
+            'about_title' => 'Tentang Prodi S1 Ilmu Keperawatan',
+            'about_description' => "Program Studi S1 Ilmu Keperawatan STIKES Panti Waluya Malang menyelenggarakan pendidikan tinggi tahap akademik Sarjana Keperawatan (S.Kep) yang unggul dan berkarakter kasih.\n\nKurikulum kami dirancang berbasis Outcome-Based Education (OBE) dan standar nasional KKNI, berorientasi pada penguasaan landasan ilmiah keperawatan, asuhan keperawatan holistik, paliatif, medikal bedah, serta kegawatdaruratan.\n\nDidukung tenaga pengajar berkualifikasi S2/S3 Keperawatan dan Spesialis, laboratorium berstandar rumah sakit, OSCE Center, serta jaringan Rumah Sakit Pendidikan Tipe A dan B, kami berkomitmen mencetak sarjana keperawatan yang kompeten dan siap melanjutkan ke jenjang Profesi Ners.",
+            'vision' => 'Menjadi Program Studi S1 Ilmu Keperawatan yang Unggul, Inovatif, dan Berdaya Saing Global Berlandaskan Nilai-Nilai Kasih dan Kearifan Lokal pada Tahun 2035.',
+            'mission' => "1. Menyelenggarakan pendidikan sarjana keperawatan bermutu tinggi berbasis kurikulum OBE (Outcome-Based Education).\n2. Mengembangkan penelitian inovatif berbasis bukti (Evidence-Based Nursing) guna memperkaya ilmu pengetahuan dan mutu pelayanan kesehatan.\n3. Melaksanakan pengabdian kepada masyarakat berbasis hasil riset keperawatan untuk meningkatkan derajat kesehatan komunitas dan kemandirian keluarga.\n4. Membina pembentukan karakter lulusan yang berintegritas tinggi, berdisiplin, beretika luhur, dan berjiwa cinta kasih dalam melayani sesama.\n5. Menjalin kerjasama strategis dengan rumah sakit pendidikan, institusi kesehatan, dan organisasi profesi (PPNI).",
+            'prodi_graduate_profile' => "Lulusan Sarjana Keperawatan (S.Kep) dipersiapkan sebagai calon Care Provider yang kompeten secara akademik, Communicator & Educator Kesehatan, calon Manager Layanan Keperawatan, serta Researcher Pemula di bidang keperawatan.",
             
             // Kontak & Lokasi
             'contact_email' => 'keperawatan@pantiwaluya.ac.id',
             'contact_phone' => '(0341) 569275',
             'contact_whatsapp' => '6281234567890',
             'enable_whatsapp_floating' => '1',
-            'whatsapp_floating_message' => 'Halo Admin Prodi S1 Keperawatan & Ners, saya ingin bertanya seputar informasi akademik.',
-            'contact_room' => 'Gedung Rektorat Lt. 2, Ruang Prodi S1 Keperawatan & Profesi Ners',
+            'whatsapp_floating_message' => 'Halo Admin Prodi S1 Keperawatan, saya ingin bertanya seputar informasi akademik.',
+            'contact_room' => 'Gedung Rektorat Lt. 2, Ruang Prodi S1 Ilmu Keperawatan',
             'contact_address' => 'Jl. Yulius Usman No. 62, Kasin, Kec. Klojen, Kota Malang, Jawa Timur 65117',
             'operating_hours' => 'Senin - Jumat: 08.00 - 16.00 WIB',
             'google_maps_embed' => 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.213601444588!2d112.62473467499647!3d-7.976868692048386!2m3!1f0!2f0!3f0!3m2!1i1024!2f768!4f13.1!3m3!1m2!1s0x2dd62828b49e1a17%3A0xc3cb73f1d3c01fa9!2sSTIKes%20Panti%20Waluya%20Malang!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid',
@@ -115,13 +115,13 @@ class DatabaseSeeder extends Seeder
 
             // Statistik Capaian di Beranda
             'stat_1_number' => '98%',
-            'stat_1_label' => 'Kelulusan UKOM Ners',
+            'stat_1_label' => 'Kelulusan Tepat Waktu',
             'stat_2_number' => '100%',
-            'stat_2_label' => 'Dosen S2/S3 & Ners Spesialis',
-            'stat_3_number' => '25+',
-            'stat_3_label' => 'RS & Wahana Praktik Mitra',
-            'stat_4_number' => '1.500+',
-            'stat_4_label' => 'Alumni Ners Terserap Kerja',
+            'stat_2_label' => 'Dosen S2/S3 Keperawatan',
+            'stat_3_number' => '10+',
+            'stat_3_label' => 'Lab Simulasi & OSCE',
+            'stat_4_number' => '25+',
+            'stat_4_label' => 'RS & Wahana Praktik Mitra',
         ];
 
         foreach ($defaultSettings as $key => $value) {
@@ -133,8 +133,8 @@ class DatabaseSeeder extends Seeder
         $cat2 = Category::updateOrCreate(['slug' => 'praktik-klinik-profesi'], ['name' => 'Praktik Klinik & Profesi', 'type' => 'post', 'description' => 'Informasi stase klinik dan rotasi RS']);
         $cat3 = Category::updateOrCreate(['slug' => 'pengumuman-prodi'], ['name' => 'Pengumuman Resmi', 'type' => 'post', 'description' => 'Edaran dan pengumuman resmi prodi']);
         $catDoc1 = Category::updateOrCreate(['slug' => 'pedoman-panduan'], ['name' => 'Buku Panduan & Pedoman', 'type' => 'document', 'description' => 'Buku pedoman akademik dan praktik klinik']);
-        $catDoc2 = Category::updateOrCreate(['slug' => 'format-skripsi-kian'], ['name' => 'Format Skripsi & KIAN', 'type' => 'document', 'description' => 'Format penulisan tugas akhir sarjana dan profesi']);
-        $catDoc3 = Category::updateOrCreate(['slug' => 'formulir-praktik'], ['name' => 'Formulir Praktik Klinik', 'type' => 'document', 'description' => 'Logbook dan formulir administrasi stase']);
+        $catDoc2 = Category::updateOrCreate(['slug' => 'format-skripsi'], ['name' => 'Format Skripsi', 'type' => 'document', 'description' => 'Format penulisan tugas akhir sarjana keperawatan']);
+        $catDoc3 = Category::updateOrCreate(['slug' => 'formulir-praktik'], ['name' => 'Formulir Praktik Klinik', 'type' => 'document', 'description' => 'Logbook dan formulir administrasi praktik']);
 
         // 4. Berita & Pengumuman Prodi
         Post::updateOrCreate(
@@ -144,8 +144,8 @@ class DatabaseSeeder extends Seeder
                 'category_id' => $cat2->id,
                 'user_id' => $superAdmin->id,
                 'type' => 'berita',
-                'summary' => 'Prodi S1 Keperawatan dan Profesi Ners secara resmi memberangkatkan mahasiswa untuk menjalani rotasi praktik klinik.',
-                'content' => '<p>Program Studi S1 Keperawatan dan Pendidikan Profesi Ners STIKES Panti Waluya Malang menyelenggarakan acara pembekalan dan pelepasan mahasiswa Praktik Klinik Keperawatan (PKK) di Rumah Sakit jejaring pendidikan wilayah Jawa Timur.</p><p>Kegiatan praktik klinik ini bertujuan untuk mengasah kompetensi asuhan keperawatan langsung kepada pasien secara holistik, mengutamakan keselamatan pasien (patient safety), dan menjunjung tinggi kode etik keperawatan.</p>',
+                'summary' => 'Prodi S1 Ilmu Keperawatan secara resmi memberangkatkan mahasiswa untuk menjalani rotasi praktik klinik keperawatan.',
+                'content' => '<p>Program Studi S1 Ilmu Keperawatan STIKES Panti Waluya Malang menyelenggarakan acara pembekalan dan pelepasan mahasiswa Praktik Klinik Keperawatan (PKK) di Rumah Sakit jejaring pendidikan wilayah Jawa Timur.</p><p>Kegiatan praktik klinik ini bertujuan untuk mengasah kompetensi asuhan keperawatan dasar hingga klinis kepada pasien secara holistik, mengutamakan keselamatan pasien (patient safety), dan menjunjung tinggi kode etik keperawatan.</p>',
                 'is_featured' => true,
                 'is_published' => true,
                 'published_at' => now()->subDays(2),
@@ -154,14 +154,14 @@ class DatabaseSeeder extends Seeder
         );
 
         Post::updateOrCreate(
-            ['slug' => 'workshop-persiapan-uji-kompetensi-nasional-ners-2025'],
+            ['slug' => 'kuliah-pakar-keperawatan-holistik-dan-paliatif-2025'],
             [
-                'title' => 'Workshop Intensif Persiapan Uji Kompetensi Nasional (Exit Exam) Ners Periode 2025',
+                'title' => 'Kuliah Pakar: Penguatan Kompetensi Asuhan Keperawatan Holistik & Paliatif Era Modern',
                 'category_id' => $cat1->id,
                 'user_id' => $superAdmin->id,
                 'type' => 'berita',
-                'summary' => 'Mempersiapkan lulusan Ners dengan pemantapan materi soal klinis dan simulasi CBT berskala nasional.',
-                'content' => '<p>Dalam upaya mempertahankan rekor tingkat kelulusan tinggi (First Taker Pass Rate), Prodi menyelenggarakan Workshop Pemantapan Soal Uji Kompetensi Nasional Ners (UKOM). Narasumber pakar keperawatan membedah soal-soal vignete 7 area keperawatan klinis dan strategi manajemen waktu saat ujian CBT.</p>',
+                'summary' => 'Membekali mahasiswa S1 Keperawatan dengan wawasan evidence-based nursing terkini dari praktisi dan pakar keperawatan.',
+                'content' => '<p>Dalam rangka memperkaya wawasan akademik berbasis bukti, Prodi S1 Ilmu Keperawatan menyelenggarakan Kuliah Pakar bertema Asuhan Keperawatan Holistik dan Paliatif. Narasumber memaparkan pendekatan terpadu dalam menangani pasien kronis serta peluang riset mahasiswa sarjana.</p>',
                 'is_featured' => true,
                 'is_published' => true,
                 'published_at' => now()->subDays(5),
@@ -170,14 +170,14 @@ class DatabaseSeeder extends Seeder
         );
 
         Post::updateOrCreate(
-            ['slug' => 'sosialisasi-alur-penyusunan-skripsi-dan-kian-tahun-akademik-2025'],
+            ['slug' => 'sosialisasi-alur-penyusunan-skripsi-tahun-akademik-2025'],
             [
-                'title' => 'Sosialisasi Alur Penyusunan Skripsi & Sidang Karya Ilmiah Akhir Ners (KIAN)',
+                'title' => 'Sosialisasi Alur Penyusunan Skripsi & Seminar Proposal Mahasiswa S1 Keperawatan',
                 'category_id' => $cat3->id,
                 'user_id' => $superAdmin->id,
                 'type' => 'pengumuman',
-                'summary' => 'Pedoman pengajuan judul, alur bimbingan dosen pembimbing, hingga syarat kelayakan ujian sidang hasil.',
-                'content' => '<p>Diberitahukan kepada seluruh mahasiswa tingkat akhir Program Sarjana dan Program Profesi Ners mengenai jadwal pengusulan proposal skripsi dan KIAN. Buku pedoman penulisan dan format lembar pengesahan terbaru telah dapat diunduh pada Pusat Unduhan website resmi prodi.</p>',
+                'summary' => 'Pedoman pengajuan judul, alur bimbingan dosen pembimbing, hingga syarat kelayakan ujian sidang hasil skripsi.',
+                'content' => '<p>Diberitahukan kepada seluruh mahasiswa tingkat akhir Program Studi S1 Ilmu Keperawatan mengenai jadwal pengusulan proposal skripsi. Buku pedoman penulisan dan format lembar pengesahan terbaru telah dapat diunduh pada Pusat Unduhan website resmi prodi.</p>',
                 'is_featured' => false,
                 'is_published' => true,
                 'published_at' => now()->subDays(8),
@@ -187,42 +187,42 @@ class DatabaseSeeder extends Seeder
 
         // 5. Layanan Mahasiswa & Akademik Prodi
         Service::updateOrCreate(
-            ['slug' => 'layanan-praktik-klinik-dan-stase-ners'],
+            ['slug' => 'layanan-praktik-klinik-keperawatan'],
             [
-                'title' => 'Layanan Praktik Klinik & Stase Profesi Ners',
+                'title' => 'Layanan Praktik Klinik Keperawatan (PKK)',
                 'icon' => 'fa-solid fa-user-nurse',
-                'summary' => 'Koordinasi penempatan, pembekalan, dan supervisi stase klinik di Rumah Sakit jejaring dan komunitas.',
-                'description' => 'Program Studi memfasilitasi rotasi praktik klinik mahasiswa tahap sarjana dan profesi ners di berbagai stase keperawatan (KMB, Maternitas, Anak, Jiwa, Gadar-Kritis, Komunitas, Gerontik, dan Manajemen Keperawatan).',
-                'requirements' => "1. Telah menyelesaikan beban SKS prasyarat akademik\n2. Surat Keterangan Lulus Pembekalan & OSCE Internal\n3. Bukti Vaksinasi & Medical Check-Up\n4. Surat Izin Orang Tua/Wali",
-                'procedure' => "1. Mahasiswa melakukan pendaftaran stase di sistem akademik prodi.\n2. Mengikuti pembekalan teknis dan uji keterampilan klinik (OSCE).\n3. Penyerahan ke Rumah Sakit Pendidikan mitra.\n4. Pelaksanaan stase klinik dan bimbingan preseptor.",
+                'summary' => 'Koordinasi penempatan, pembekalan skill lab, dan supervisi praktik klinik tahap akademik di RS jejaring.',
+                'description' => 'Program Studi memfasilitasi rotasi praktik klinik keperawatan mahasiswa tahap sarjana di berbagai area keperawatan (KMB, Maternitas, Anak, Jiwa, dan Komunitas) untuk mengaplikasikan teori keperawatan secara langsung.',
+                'requirements' => "1. Telah menyelesaikan beban SKS prasyarat akademik\n2. Lulus Uji Keterampilan Klinik (OSCE Internal)\n3. Bukti Vaksinasi & Medical Check-Up\n4. Surat Izin Orang Tua/Wali",
+                'procedure' => "1. Mahasiswa melakukan pendaftaran PKK di sistem akademik prodi.\n2. Mengikuti pembekalan teknis dan simulasi laboratorium.\n3. Penyerahan ke Rumah Sakit Pendidikan mitra.\n4. Pelaksanaan praktik klinik dan bimbingan preseptor.",
                 'order_index' => 1,
                 'is_active' => true,
             ]
         );
 
         Service::updateOrCreate(
-            ['slug' => 'bimbingan-skripsi-dan-karya-ilmiah-ners'],
+            ['slug' => 'bimbingan-skripsi-sarjana-keperawatan'],
             [
-                'title' => 'Bimbingan Skripsi & Sidang KIAN',
+                'title' => 'Bimbingan & Sidang Skripsi S1 Keperawatan',
                 'icon' => 'fa-solid fa-graduation-cap',
-                'summary' => 'Pelayanan pengajuan judul, penetapan dosen pembimbing, seminar proposal, hingga sidang hasil karya ilmiah.',
-                'description' => 'Layanan akademik bagi mahasiswa S1 Keperawatan untuk penyusunan Skripsi dan mahasiswa Profesi Ners untuk penyusunan Karya Ilmiah Akhir Ners (KIAN) berbasis studi kasus klinis.',
-                'requirements' => "1. KRS Skripsi/KIAN telah disetujui Dosen PA\n2. Naskah Proposal Penelitian / Analisis Kasus\n3. Lembar Persetujuan Pembimbing\n4. Bebas Administrasi Keuangan",
-                'procedure' => "1. Pengajuan judul dan usulan pembimbing ke Koordinator Skripsi/KIAN.\n2. Penetapan SK Pembimbing oleh Prodi.\n3. Proses bimbingan minimal 8 kali pertemuan.\n4. Pendaftaran seminar proposal dan sidang hasil.",
+                'summary' => 'Pelayanan pengajuan judul, penetapan dosen pembimbing, seminar proposal, hingga sidang hasil skripsi.',
+                'description' => 'Layanan akademik bagi mahasiswa S1 Ilmu Keperawatan untuk penyusunan Tugas Akhir Skripsi berbasis riset keperawatan dan Evidence-Based Nursing.',
+                'requirements' => "1. KRS Skripsi telah disetujui Dosen PA\n2. Naskah Proposal Penelitian Keperawatan\n3. Lembar Persetujuan Pembimbing\n4. Bebas Administrasi Keuangan",
+                'procedure' => "1. Pengajuan judul dan usulan pembimbing ke Koordinator Skripsi.\n2. Penetapan SK Pembimbing oleh Prodi.\n3. Proses bimbingan minimal 8 kali pertemuan.\n4. Pendaftaran seminar proposal dan ujian sidang skripsi.",
                 'order_index' => 2,
                 'is_active' => true,
             ]
         );
 
         Service::updateOrCreate(
-            ['slug' => 'bimbingan-uji-kompetensi-nasional-ners'],
+            ['slug' => 'layanan-laboratorium-keperawatan-dan-osce'],
             [
-                'title' => 'Pendampingan & Try Out Uji Kompetensi (UKOM) Ners',
-                'icon' => 'fa-solid fa-award',
-                'summary' => 'Program pembinaan intensif, try out Computer Based Test (CBT), dan pendaftaran exit exam nasional Ners.',
-                'description' => 'Fasilitasi persiapan menghadapi Uji Kompetensi Nasional Ners (UKOM) melalui review soal, bimbingan materi komprehensif, dan simulasi CBT berkala untuk mencapai tingkat kelulusan optimal.',
-                'requirements' => "1. Mahasiswa terdaftar pada semester akhir tahap Profesi Ners\n2. Telah menyelesaikan seluruh stase klinik\n3. Mengikuti rangkaian Try Out Internal Prodi\n4. Berkas administrasi pendaftaran UKOM Nasional",
-                'procedure' => "1. Pendaftaran peserta UKOM via sekretariat prodi.\n2. Mengikuti bimbingan intensif dan try out berkala.\n3. Verifikasi data peserta di portal nasional.\n4. Pelaksanaan ujian CBT dan pengurusan berkas STR pasca kelulusan.",
+                'title' => 'Peminjaman Lab Keperawatan & Simulasi OSCE',
+                'icon' => 'fa-solid fa-stethoscope',
+                'summary' => 'Fasilitas latihan keterampilan klinis mandiri, penggunaan manekin phantom, dan ujian kompetensi laboratorium.',
+                'description' => 'Mahasiswa S1 Ilmu Keperawatan dapat mengakses laboratorium keperawatan terpadu untuk latihan praktik mandiri maupun terjadwal di bawah supervisi laboran dan dosen pengampu.',
+                'requirements' => "1. Mahasiswa aktif Prodi S1 Ilmu Keperawatan\n2. Mengisi formulir peminjaman ruang dan alat lab\n3. Mematuhi SOP keselamatan dan kebersihan laboratorium",
+                'procedure' => "1. Mengajukan jadwal penggunaan lab ke Koordinator Laboratorium.\n2. Verifikasi ketersediaan alat oleh Pranata Lab.\n3. Pelaksanaan latihan keterampilan klinis.\n4. Pengembalian dan pengecekan kondisi alat.",
                 'order_index' => 3,
                 'is_active' => true,
             ]
@@ -242,13 +242,13 @@ class DatabaseSeeder extends Seeder
             ]
         );
 
-        // 6. Dosen & Susunan Pengelola Prodi S1 Keperawatan & Ners
+        // 6. Dosen & Susunan Pengelola Prodi S1 Ilmu Keperawatan
         TeamMember::updateOrCreate(
             ['name' => 'Ns. Maria Magdalena, M.Kep., Sp.Kep.MB'],
             [
                 'title_degree' => 'M.Kep., Sp.Kep.MB',
                 'identifier' => 'NIDN. 0712058501',
-                'position' => 'Ketua Program Studi S1 Keperawatan & Ners',
+                'position' => 'Ketua Program Studi S1 Ilmu Keperawatan',
                 'type' => 'dosen',
                 'expertise' => 'Keperawatan Medikal Bedah & Luka Modern',
                 'academic_rank' => 'Lektor',
@@ -265,7 +265,7 @@ class DatabaseSeeder extends Seeder
             [
                 'title_degree' => 'M.Kep., Sp.Kep.Kom',
                 'identifier' => 'NIDN. 0725088902',
-                'position' => 'Sekretaris Prodi & Koordinator Profesi Ners',
+                'position' => 'Sekretaris Program Studi S1 Ilmu Keperawatan',
                 'type' => 'dosen',
                 'expertise' => 'Keperawatan Komunitas & Promosi Kesehatan',
                 'academic_rank' => 'Lektor',
@@ -394,13 +394,13 @@ class DatabaseSeeder extends Seeder
         );
 
         Event::updateOrCreate(
-            ['slug' => 'simulasi-try-out-cbt-uji-kompetensi-ners-batch-1'],
+            ['slug' => 'seminar-nasional-keperawatan-holistik-2025'],
             [
-                'title' => 'Simulasi Try Out CBT Uji Kompetensi Ners (UKOM) Batch 1',
-                'location' => 'Laboratorium Komputer CBT Center STIKES Panti Waluya',
+                'title' => 'Seminar Nasional Keperawatan Holistik & Evidence-Based Practice',
+                'location' => 'Aula Utama STIKES Panti Waluya Malang',
                 'start_date' => now()->addDays(28)->setTime(9, 0),
                 'end_date' => now()->addDays(28)->setTime(12, 30),
-                'description' => 'Simulasi ujian CBT berbasis komputer standar nasional untuk mengukur kesiapan materi, analisis kasus klinik, dan akurasi waktu mahasiswa.',
+                'description' => 'Forum ilmiah tahunan Prodi S1 Ilmu Keperawatan yang menghadirkan pakar klinis, akademisi, dan mahasiswa keperawatan.',
                 'registration_link' => '',
                 'is_active' => true,
             ]
@@ -408,26 +408,26 @@ class DatabaseSeeder extends Seeder
 
         // 8. Dokumen & Buku Panduan Prodi
         Document::updateOrCreate(
-            ['title' => 'Buku Pedoman Praktik Profesi Ners Edisi 2025'],
+            ['title' => 'Buku Pedoman Akademik Prodi S1 Ilmu Keperawatan Edisi 2025'],
             [
                 'category_id' => $catDoc1->id,
-                'file_path' => 'documents/buku_pedoman_profesi_ners_2025.pdf',
+                'file_path' => 'documents/buku_pedoman_s1_keperawatan_2025.pdf',
                 'file_type' => 'PDF',
                 'file_size' => '3.1 MB',
-                'description' => 'Panduan lengkap capaian kompetensi, tata tertib, dan format evaluasi stase klinik profesi ners.',
+                'description' => 'Panduan lengkap kurikulum OBE, beban SKS, tata tertib akademik, dan capaian pembelajaran S1 Ilmu Keperawatan.',
                 'downloads_count' => 412,
                 'is_published' => true,
             ]
         );
 
         Document::updateOrCreate(
-            ['title' => 'Buku Panduan Penulisan Skripsi & Karya Ilmiah Akhir Ners (KIAN)'],
+            ['title' => 'Buku Panduan Penulisan Skripsi Mahasiswa S1 Keperawatan'],
             [
                 'category_id' => $catDoc2->id,
-                'file_path' => 'documents/panduan_skripsi_kian.pdf',
+                'file_path' => 'documents/panduan_skripsi_keperawatan.pdf',
                 'file_type' => 'PDF',
                 'file_size' => '2.5 MB',
-                'description' => 'Petunjuk teknis penulisan karya ilmiah, format laporan studi kasus asuhan keperawatan, dan tata cara sidang.',
+                'description' => 'Petunjuk teknis penulisan proposal dan skripsi keperawatan, format sitasi, dan tata cara sidang.',
                 'downloads_count' => 380,
                 'is_published' => true,
             ]
@@ -440,7 +440,7 @@ class DatabaseSeeder extends Seeder
                 'file_path' => 'documents/format_logbook_klinik.docx',
                 'file_type' => 'DOCX',
                 'file_size' => '520 KB',
-                'description' => 'Format resmi pencatatan tindakan keperawatan mandiri, bimbingan preseptor, dan rekapitulasi presensi dinas.',
+                'description' => 'Format resmi pencatatan tindakan keperawatan dasar hingga klinis dan rekapitulasi presensi praktik.',
                 'downloads_count' => 295,
                 'is_published' => true,
             ]
@@ -448,9 +448,9 @@ class DatabaseSeeder extends Seeder
 
         // 9. Banner Carousel Beranda
         Carousel::updateOrCreate(
-            ['title' => 'Program Studi S1 Keperawatan & Pendidikan Profesi Ners'],
+            ['title' => 'Program Studi S1 Ilmu Keperawatan'],
             [
-                'subtitle' => 'Mencetak Ners profesional, kompeten, inovatif, dan berkarakter kasih yang siap mengabdi di tingkat nasional maupun internasional.',
+                'subtitle' => 'Mencetak Sarjana Keperawatan profesional, kompeten, inovatif, dan berkarakter kasih yang siap mengabdi di tingkat nasional maupun internasional.',
                 'image_path' => 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1920&q=80',
                 'button_text' => 'Profil Program Studi',
                 'button_link' => '/profil',

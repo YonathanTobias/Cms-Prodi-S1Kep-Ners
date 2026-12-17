@@ -393,7 +393,7 @@
                         <i class="fa-solid fa-user-graduate"></i>
                         <span>Profil Lulusan Utama</span>
                     </div>
-                    <h3 class="text-xl sm:text-2xl font-extrabold text-white">Prospek & Peran Lulusan Ners</h3>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white">Prospek & Peran Lulusan</h3>
                     <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
                         {{ get_setting('prodi_graduate_profile') }}
                     </p>
